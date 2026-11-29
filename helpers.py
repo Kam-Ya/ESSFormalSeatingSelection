@@ -1,7 +1,6 @@
-import gspread
 
-EMAIL_COL = "Email"
-TICKETS_COL = "Number of Tickets"
+EMAIL_COL = "Email address"
+TICKETS_COL = "Quantity of tickets for purchase $65 per ticket"
 SEATS_COL = "Seats"
 
 def getTickets(val):
@@ -10,9 +9,6 @@ def getTickets(val):
     except (ValueError, TypeError):
         return 0
 
-
-def getSeats(value):
-    return [s.strip() for s in str(value).split(",") if s.strip()]
 
 def find_user(email, rows):
     email = email.strip().lower()
